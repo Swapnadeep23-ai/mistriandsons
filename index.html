@@ -1,0 +1,1145 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<style>:root{color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>Mistri & Sons</title>
+<meta name="claude:search" content="Website for Mistri &amp; Sons, a jute, cotton, canvas and juco bag manufacturer and exporter in West Bengal, India. One long page with home, product photos by material, a filterable design gallery with front, back and side views, custom printing, how we work and a WhatsApp quote form. Green and cream eco-craft look. Also called a bag catalogue or B2B landing page.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;0,800;1,600&family=Inter:wght@400;500;600;700&family=Dancing+Script:wght@600;700&display=swap">
+<style>
+/* Layout: one long scroll. Sticky header, then sections in the order Home, Range, About, Products, Custom Prints, How We Work, Contact, Footer. Deep green bands cut through warm cream sections. */
+:root{
+  --bg:#FBF6EC; --bg2:#F3EBDA; --card:#FFFDF8; --fg:#2A2A24; --muted:#5E5E52;
+  --head:#14432A; --band:#14432A; --band-fg:#F3EEDF; --gold:#A8802F; --wa:#25A244; --wa-fg:#fff;
+  --line:rgba(20,67,42,.14); --jute:#C9A06A; --shadow:0 6px 22px rgba(20,67,42,.10);
+  --serif:"Playfair Display",Georgia,"Times New Roman",serif;
+  --sans:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --script:"Dancing Script","Segoe Script",cursive;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0F1A14; --bg2:#14221A; --card:#182A1F; --fg:#EDE7D8; --muted:#A9B4A9;
+  --head:#DCEBD8; --band:#0A2617; --band-fg:#F3EEDF; --gold:#D4AC52; --wa:#2BB24C;
+  --line:rgba(255,255,255,.13); --shadow:0 6px 22px rgba(0,0,0,.35); color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0F1A14; --bg2:#14221A; --card:#182A1F; --fg:#EDE7D8; --muted:#A9B4A9;
+  --head:#DCEBD8; --band:#0A2617; --band-fg:#F3EEDF; --gold:#D4AC52; --wa:#2BB24C;
+  --line:rgba(255,255,255,.13); --shadow:0 6px 22px rgba(0,0,0,.35); color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:88px}
+body{margin:0;background:var(--bg);color:var(--fg);font:400 15px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:40}
+img,svg{max-width:100%}
+a{color:inherit;text-decoration:none}
+h1,h2,h3,h4{font-family:var(--serif);color:var(--head);margin:0;text-wrap:balance;line-height:1.12}
+p{margin:0}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.ico{width:1.2em;height:1.2em;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.ico.fill{fill:currentColor;stroke:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.script{font-family:var(--script);font-weight:700;color:var(--gold);letter-spacing:0}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;padding:.8em 1.35em;border-radius:999px;font:600 14px/1.2 var(--sans);border:1.5px solid transparent;cursor:pointer;white-space:nowrap;transition:transform .15s,box-shadow .15s}
+.btn:hover{transform:translateY(-1px);box-shadow:var(--shadow)}
+.btn.green{background:var(--band);color:var(--band-fg)}
+.btn.out{border-color:var(--head);color:var(--head);background:transparent}
+.btn.wa{background:var(--wa);color:var(--wa-fg)}
+.btn.gold{background:#D9B35F;color:#1D3A28}
+.btn.sm{padding:.62em 1em;font-size:12.5px}
+.btn.block{width:100%}
+
+/* top bar */
+.topbar{background:var(--band);color:var(--band-fg);font-size:12.5px}
+.topbar .wrap{display:flex;justify-content:space-between;align-items:center;gap:8px 24px;padding-block:9px;flex-wrap:wrap}
+.topbar .grp{display:flex;gap:6px 22px;flex-wrap:wrap;align-items:center}
+.topbar span{display:inline-flex;align-items:center;gap:7px}
+.flags{display:inline-flex;gap:14px}
+
+/* header */
+.site-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:30;background:var(--bg);border-bottom:1px solid var(--line)}
+.site-header .wrap{display:flex;align-items:center;gap:24px;padding-block:12px}
+.logo{display:flex;align-items:center;gap:10px}
+.logo-mark{width:54px;height:54px;border-radius:50%;border:2px solid var(--head);display:grid;place-items:center;font:700 26px var(--serif);color:var(--head);position:relative;background:var(--bg)}
+.logo-mark i{position:absolute;left:-7px;bottom:2px;width:16px;height:22px;background:#6F9A3F;border-radius:0 100% 0 100%;transform:rotate(-20deg);opacity:.9}
+.logo-t{display:flex;flex-direction:column;line-height:1}
+.logo-t b{font:600 31px/1 var(--serif);color:var(--head);letter-spacing:.2px}
+.logo-t b em{font-style:normal;color:var(--gold);font-weight:500}
+.logo-t small{font:600 9.5px var(--sans);letter-spacing:.2em;color:var(--muted);margin-top:5px;text-transform:uppercase}
+.nav{display:flex;gap:30px;margin-left:auto;margin-right:auto}
+.nav a{font-weight:500;color:var(--fg);padding:8px 0;border-bottom:2px solid transparent;display:inline-flex;align-items:center;gap:4px}
+.nav a:hover,.nav a.on{color:var(--head);border-color:var(--gold)}
+.hdr-cta{display:flex;align-items:center;gap:20px}
+.exp-mini{display:flex;gap:9px;align-items:center;font-size:12px;line-height:1.3;color:var(--muted)}
+.exp-mini b{display:block;color:var(--fg);font-size:13.5px}
+.burger{display:none;margin-left:auto;background:none;border:1.5px solid var(--line);border-radius:10px;width:44px;height:44px;color:var(--head);cursor:pointer}
+
+/* hero */
+.hero{position:relative;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);gap:20px;align-items:center;padding-block:42px 36px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:7px 16px;font:600 11.5px var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--head)}
+.hero h1{font-size:clamp(46px,6.2vw,88px);font-weight:700;margin-top:22px;line-height:.98}
+.hero h1 .script{display:block;font-size:.55em;margin:.05em 0 .0em .5em;line-height:1}
+.hero .rule{width:min(380px,70%);height:5px;margin:10px 0 18px;background:linear-gradient(90deg,var(--gold),transparent);border-radius:9px}
+.hero .lead{font-size:16px;color:var(--fg)}
+.hero .lead b{color:var(--head)}
+.hero .sub{margin-top:10px;max-width:520px;color:var(--muted)}
+.cta-row{display:flex;gap:14px;flex-wrap:wrap;margin-top:24px}
+.proof{display:flex;gap:20px 26px;flex-wrap:wrap;margin-top:28px;align-items:center}
+.proof > div{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--muted);line-height:1.35}
+.proof b{display:block;color:var(--fg);font-size:12.5px}
+.proof .sep{width:1px;height:34px;background:var(--line)}
+.avatars{display:flex}
+.avatars i{width:30px;height:30px;border-radius:50%;border:2px solid var(--bg);margin-left:-8px;display:block}
+.avatars i:first-child{margin-left:0}
+.stars{color:#E2A93B;letter-spacing:2px;font-size:12px}
+.hero-art{position:relative;min-height:440px}
+.hero-art .blob{position:absolute;inset:-6% -30% -8% 2%;background:radial-gradient(ellipse at 40% 50%,#D8BC8C 0%,#CFAE78 55%,transparent 72%);opacity:.65;border-radius:50%}
+.hero-art svg.cluster{position:relative;width:100%;height:auto;display:block}
+.float{position:absolute;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 16px;box-shadow:var(--shadow);display:flex;gap:11px;align-items:center;font-size:12px;color:var(--muted);line-height:1.3}
+.float b{display:block;color:var(--head);font:600 15px var(--serif)}
+.float.a{top:2%;right:0}
+.float.b{bottom:4%;left:0}
+.leafdeco{position:absolute;left:-30px;top:30%;width:120px;opacity:.5;pointer-events:none}
+
+/* feature strip */
+.strip{background:var(--band);color:var(--band-fg)}
+.strip .wrap{display:grid;grid-template-columns:repeat(5,1fr);gap:0;padding-block:20px}
+.strip .it{display:flex;gap:13px;align-items:center;padding:4px 18px;border-left:1px solid rgba(255,255,255,.16)}
+.strip .it:first-child{border-left:0;padding-left:0}
+.strip .ico{width:34px;height:34px;stroke-width:1.3}
+.strip b{display:block;font-size:14px;font-weight:600}
+.strip span{font-size:12px;opacity:.8}
+
+/* section scaffolding */
+section{scroll-margin-top:84px}
+.sec{padding-block:64px}
+.kicker{font:600 12px var(--sans);letter-spacing:.24em;text-transform:uppercase;color:var(--gold)}
+.sec-h{display:flex;justify-content:space-between;align-items:end;gap:20px 40px;flex-wrap:wrap;margin-bottom:26px}
+.sec-h h2{font-size:clamp(30px,3.6vw,44px);font-weight:600}
+.sec-h p{color:var(--muted);max-width:420px}
+.link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:var(--head)}
+
+/* range */
+.range{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.rc{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:block;transition:transform .2s,box-shadow .2s}
+.rc:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.rc .pic{height:158px;display:grid;place-items:end center;overflow:hidden}
+
+.rc .meta{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;gap:10px}
+.rc b{font:600 14.5px var(--sans);color:var(--head);display:block}
+.rc small{color:var(--muted);font-size:12px}
+.rc .go{width:26px;height:26px;border-radius:50%;border:1px solid var(--line);display:grid;place-items:center;color:var(--head);flex:none}
+
+/* two bands under range */
+.duo{display:grid;grid-template-columns:1fr 1.05fr;margin-top:40px}
+.duo .l{background:var(--band);color:var(--band-fg);padding:22px max(16px,env(safe-area-inset-left,0px));display:flex;gap:20px;align-items:center;justify-content:flex-end}
+.duo .l .t{max-width:520px}
+.duo .l h4{color:var(--band-fg);font:600 17px var(--sans)}
+.duo .l p{font-size:13px;opacity:.85;margin:4px 0 8px}
+.duo .l .stitch{width:150px;height:64px;border-radius:8px;flex:none;background:repeating-linear-gradient(90deg,#8F6B3A 0 3px,#B48A52 3px 7px);position:relative;overflow:hidden}
+.duo .l .stitch::after{content:"";position:absolute;left:10%;right:10%;top:50%;border-top:2px dashed #F2E3BF}
+.duo .r{background:var(--bg2);padding:22px max(16px,env(safe-area-inset-right,0px));display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.duo .r h4{font:600 17px var(--sans)}
+.duo .r p{font-size:12.5px;color:var(--muted)}
+.mini-bags{display:flex}
+.mini-bags i{width:46px;height:46px;border-radius:50%;border:2px solid var(--bg2);margin-left:-8px;display:block}
+.mini-bags i:first-child{margin-left:0}
+
+/* about */
+.about{background:var(--bg2)}
+.about .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
+.about h2{font-size:clamp(38px,5vw,66px);font-weight:700;line-height:1.03;margin:14px 0 18px}
+.about h2 .script{font-size:1.05em;font-weight:700}
+.feats{display:grid;grid-template-columns:1fr 1fr;gap:20px 28px;margin:26px 0}
+.ft{display:flex;gap:14px}
+.ft .dot{width:50px;height:50px;border-radius:50%;background:var(--band);color:var(--band-fg);display:grid;place-items:center;flex:none}
+.ft b{display:block;font:600 15.5px var(--serif);color:var(--head)}
+.ft span{font-size:13px;color:var(--muted);line-height:1.45;display:block}
+.since{display:flex;align-items:center;gap:24px;flex-wrap:wrap}
+.since .sig{font-family:var(--script);font-size:34px;color:var(--head);line-height:1}
+.since small{display:block;color:var(--muted);font-size:12px;text-align:center}
+.shop{position:relative;aspect-ratio:1/0.86;border-radius:30px;overflow:hidden;border:2px dashed var(--band);outline:10px solid transparent;background:linear-gradient(#5A4128,#3C2A18)}
+.shop > svg{width:100%;height:100%;display:block}
+.tag-pill{position:absolute;top:14px;right:14px;background:var(--bg);border-radius:999px;padding:8px 16px;font-size:12.5px;display:flex;gap:7px;align-items:center;color:var(--head);font-weight:500}
+.years{position:absolute;left:-6px;bottom:8%;width:130px;background:var(--band);color:var(--band-fg);border:3px double #D9B35F;border-radius:20px;padding:14px 8px;text-align:center;font-family:var(--serif)}
+.years b{display:block;font-size:38px;font-weight:600;line-height:1}
+.years span{font-size:13px}
+.vm{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:48px}
+.vm > div{display:flex;gap:18px;padding:6px 28px;border-left:1.5px dashed var(--line)}
+.vm > div:first-child{border-left:0;padding-left:0}
+.vm .dot{width:62px;height:62px;border-radius:50%;background:var(--band);color:var(--band-fg);display:grid;place-items:center;flex:none}
+.vm .dot .ico{width:28px;height:28px}
+.vm h3{font-size:21px;font-weight:600;margin-bottom:6px}
+.vm p{font-size:13.5px;color:var(--muted)}
+.vm ul{list-style:none;margin:0;padding:0;display:grid;gap:5px;font-size:13.5px}
+.vm li{display:flex;gap:8px;align-items:center}
+.vm li .ico{color:var(--wa);width:16px;height:16px}
+.supply{margin-top:44px;background:var(--band);color:var(--band-fg);border-radius:18px;padding:26px 34px;display:grid;grid-template-columns:auto 1fr auto;gap:24px;align-items:center;position:relative;overflow:hidden}
+.supply h3{color:var(--band-fg);font-size:clamp(24px,3vw,34px);font-weight:500}
+.supply h3 .script{color:#E4C06F;font-size:1.1em}
+.supply p{opacity:.85;margin-top:6px}
+.supply .globe{width:78px;height:78px;border:1.5px solid rgba(255,255,255,.4);border-radius:50%;display:grid;place-items:center}
+.supply .globe .ico{width:40px;height:40px;stroke-width:1.2}
+.route{display:flex;gap:30px;align-items:center;font-size:10.5px;letter-spacing:.1em;text-transform:uppercase;text-align:center;opacity:.9}
+.route .ico{display:block;margin:0 auto 6px;width:34px;height:34px;stroke-width:1.2}
+
+/* products */
+.products{background:var(--bg)}
+.center-h{text-align:center;max-width:820px;margin:0 auto 36px}
+.center-h h2{font-size:clamp(34px,4.6vw,58px);font-weight:600;margin:12px 0 14px}
+.center-h h2 em{font-family:var(--serif);font-style:italic;font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-decoration-thickness:2px;text-underline-offset:.2em}
+.center-h p{color:var(--muted)}
+.pgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pcard{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px 12px 14px;display:flex;flex-direction:column;box-shadow:var(--shadow)}
+.pcard .photo{position:relative;border-radius:10px;overflow:hidden;aspect-ratio:1/0.92;display:grid;place-items:end center}
+
+.badge{position:absolute;left:10px;top:10px;background:var(--band);color:var(--band-fg);border-radius:6px;padding:4px 10px;font:700 10.5px var(--sans);letter-spacing:.08em;text-transform:uppercase}
+.fav{position:absolute;right:10px;top:10px;width:34px;height:34px;border-radius:50%;background:var(--bg);display:grid;place-items:center;color:var(--head);border:0}
+.pcard h3{font-size:25px;font-weight:600;margin:14px 6px 8px;display:flex;align-items:center;gap:8px}
+.pcard h3 .ico{color:var(--gold);width:18px;height:18px}
+.spec{list-style:none;margin:0 6px 8px;padding:0;display:grid;gap:5px;font-size:13px}
+.spec li{display:flex;gap:9px;align-items:center}
+.spec .ico{color:var(--head);width:17px;height:17px}
+.pcard .desc{margin:0 6px 14px;font-size:13px;color:var(--muted)}
+.pcard .two{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:8px}
+.pcard .two .btn{padding:.7em .4em;font-size:12px;border-radius:8px}
+.pcard .btn.wa{border-radius:8px;font-size:13px;padding:.7em}
+.pcard .btn.req{border-radius:8px;font-size:13px;padding:.7em;margin-bottom:8px}
+.spec-bar{margin-top:20px;background:var(--band);color:var(--band-fg);border-radius:10px;display:grid;grid-template-columns:repeat(5,1fr);padding:14px 10px}
+.spec-bar div{display:flex;gap:10px;align-items:center;justify-content:center;padding:2px 12px;border-left:1px solid rgba(255,255,255,.2);font-size:13.5px;font-weight:500;text-align:left;line-height:1.4}
+.spec-bar div:first-child{border-left:0}
+.spec-bar .ico{color:#E4C06F;width:24px;height:24px}
+.need{margin-top:14px;display:flex;gap:12px 20px;align-items:center;justify-content:space-between;flex-wrap:wrap;background:var(--bg2);border-radius:10px;padding:12px 16px}
+.need b{font-weight:600}
+.need span{color:var(--muted);font-size:14px}
+.need .acts{display:flex;gap:10px;flex-wrap:wrap}
+
+/* custom prints */
+.prints{background:var(--bg2)}
+.crumb{font-size:12px;color:var(--muted);display:flex;gap:8px}
+.crumb b{color:var(--head);font-weight:600}
+.ph{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:30px;align-items:center;margin-top:18px}
+.ph h2{font-size:clamp(40px,5.4vw,72px);font-weight:700;margin:16px 0 18px;line-height:1.02}
+.ph h2 .script{font-size:1.05em}
+.ph .lead{color:var(--muted);max-width:470px}
+.ticks{display:flex;gap:10px 22px;flex-wrap:wrap;margin-top:24px}
+.ticks div{display:flex;gap:9px;align-items:center;font-size:12px;color:var(--muted);line-height:1.3}
+.ticks b{display:block;color:var(--fg);font-size:12.5px}
+.ticks .ico{color:var(--head);width:24px;height:24px}
+.ph-art{position:relative}
+.ph-art svg{width:100%;height:auto;display:block}
+.ph-art .float{right:6%;bottom:2%}
+.ph-art .float .ok{width:44px;height:44px;border-radius:50%;background:var(--band);color:var(--band-fg);display:grid;place-items:center}
+.ph-art .float b{font-size:22px}
+.pgrid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px}
+.prc{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;display:flex;flex-direction:column}
+.prc .art{height:112px;position:relative;display:grid;place-items:center;overflow:hidden;font-family:var(--serif)}
+.prc .body{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;padding:12px 14px 14px}
+.prc .ic{width:38px;height:38px;border-radius:50%;background:var(--bg2);color:var(--head);display:grid;place-items:center;grid-row:1/3}
+.prc h4{font:600 17px var(--serif)}
+.prc p{font-size:12.5px;color:var(--muted);line-height:1.4}
+.prc a{grid-column:2;font-size:12.5px;font-weight:600;color:var(--head);display:inline-flex;align-items:center;gap:6px;margin-top:2px}
+.pop{position:absolute;left:8px;top:8px;background:var(--band);color:var(--band-fg);border-radius:5px;padding:3px 9px;font:700 10px var(--sans);letter-spacing:.08em}
+.a1{background:linear-gradient(135deg,#B58F58,#9A7340);color:#2D2112}
+.a1 span{font:700 26px var(--serif);letter-spacing:.06em;transform:rotate(-8deg);text-align:center;line-height:1.1}
+.a1 small{display:block;font:600 11px var(--sans);letter-spacing:.2em}
+.a2{background:#EFE9DA;color:#fff}
+.a2 .mt{position:absolute;inset:0 0 38% 0;background:linear-gradient(180deg,#E7A56B 0%,#F2D3A0 30%,#6FA4B8 60%,#2F5D6E 100%)}
+.a2 .mt::after{content:"";position:absolute;left:18%;right:18%;bottom:0;height:70%;background:#1F4C3A;clip-path:polygon(0 100%,35% 20%,48% 52%,68% 10%,100% 100%)}
+.a2 span{position:relative;z-index:2;margin-top:58px;color:#1F3B2E;font:700 18px var(--serif);letter-spacing:.14em;text-align:center}
+.a3{background:#C7A878;color:#1E5A36}
+.a3 span{font:700 54px var(--serif);letter-spacing:-.03em;color:#1D5A37;text-shadow:1px 1px 0 rgba(255,255,255,.2)}
+.a4{background:#14110E;color:#D8B35F}
+.a4 span{font:600 30px var(--serif);letter-spacing:.16em;text-align:center;line-height:1.1}
+.a4 small{display:block;font-size:15px;letter-spacing:.28em}
+.a5{background:#E9DFC9}
+.a6{background:linear-gradient(120deg,#9E2A1E,#D6702A 60%,#E9A23D);color:#FFE9B8}
+.a6 span{font:700 20px var(--serif);text-align:center;line-height:1.3}
+.a6 small{display:block;font:600 14px var(--sans);letter-spacing:.06em;opacity:.95}
+.welcome{margin-top:40px;text-align:center}
+.welcome h3{font-size:30px;font-weight:600}
+.welcome .gl{width:110px;height:2px;background:linear-gradient(90deg,transparent,var(--gold),transparent);margin:6px auto}
+.welcome p{color:var(--muted);font-size:13.5px}
+.audience{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-top:20px}
+.audience div{display:flex;flex-direction:column;align-items:center;gap:2px;text-align:center}
+.audience .ic{width:56px;height:56px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:grid;place-items:center;color:var(--head);margin-bottom:8px}
+.audience .ic .ico{width:28px;height:28px;stroke-width:1.4}
+.audience b{font:600 13.5px var(--sans);color:var(--head)}
+.audience small{font-size:11.5px;color:var(--muted);line-height:1.35}
+.design-cta{margin-top:30px;background:var(--band);color:var(--band-fg);border-radius:14px;padding:20px 26px;display:flex;justify-content:space-between;align-items:center;gap:16px 24px;flex-wrap:wrap}
+.design-cta h3{color:var(--band-fg);font-size:26px;font-weight:500}
+.design-cta .script{font-size:26px;color:#E4C06F;display:block;line-height:1.2}
+.design-cta p{font-size:12.5px;opacity:.85;margin-top:2px}
+.design-cta .acts{display:flex;gap:12px;flex-wrap:wrap}
+.design-cta .btn.out{color:var(--band-fg);border-color:rgba(255,255,255,.7)}
+
+/* how we work */
+.how{background:var(--bg)}
+.how .center-h h2{font-size:clamp(32px,4.4vw,54px)}
+.steps{display:grid;grid-template-columns:repeat(5,1fr);gap:0;position:relative}
+.step{position:relative;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:44px 16px 18px;text-align:center;margin:0 14px;box-shadow:var(--shadow)}
+.step::after{content:"";position:absolute;right:-28px;top:50%;border:solid var(--gold);border-width:0 2px 2px 0;width:9px;height:9px;transform:translateY(-50%) rotate(-45deg)}
+.step:last-child::after{display:none}
+.step .n{position:absolute;right:12px;top:-14px;width:32px;height:32px;border-radius:50%;background:var(--band);color:var(--band-fg);font:600 15px var(--sans);display:grid;place-items:center}
+.step .ic{position:absolute;left:50%;top:-34px;transform:translateX(-50%);width:68px;height:68px;border-radius:50%;background:var(--bg2);color:var(--head);display:grid;place-items:center;border:4px solid var(--bg)}
+.step .ic .ico{width:32px;height:32px;stroke-width:1.4}
+.step h3{font-size:20px;font-weight:600;margin:20px 0 6px;font-family:var(--sans)}
+.step p{font-size:12.5px;color:var(--muted);line-height:1.5}
+.step{margin-top:34px}
+.assure{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:26px;padding-top:20px;border-top:1px solid var(--line)}
+.assure div{display:flex;gap:12px;align-items:center;justify-content:center}
+.assure .ico{width:34px;height:34px;color:var(--head);stroke-width:1.3}
+.assure b{display:block;font-size:13.5px}
+.assure span{font-size:12px;color:var(--muted)}
+
+/* contact */
+.contact{background:var(--band);color:var(--band-fg)}
+.contact .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;padding-block:54px;align-items:start}
+.pill-l{display:inline-flex;gap:8px;align-items:center;border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font:600 11px var(--sans);letter-spacing:.14em;text-transform:uppercase}
+.pill-l::before{content:"";width:7px;height:7px;border-radius:50%;background:#E4C06F}
+.contact h2{color:var(--band-fg);font-size:clamp(34px,4.6vw,58px);font-weight:600;margin:18px 0 14px;line-height:1.08}
+.contact .rule{width:260px;height:4px;border-radius:4px;background:linear-gradient(90deg,#E4C06F,transparent);margin:-4px 0 18px}
+.contact .intro{opacity:.88;max-width:520px}
+.cinfo{display:grid;grid-template-columns:1fr 1fr;gap:16px 22px;margin-top:26px}
+.cinfo div{display:flex;gap:12px;align-items:flex-start}
+.cinfo .ic{width:42px;height:42px;border:1px solid rgba(255,255,255,.3);border-radius:10px;display:grid;place-items:center;flex:none;background:rgba(255,255,255,.06)}
+.cinfo small{display:block;font-size:11.5px;opacity:.7}
+.cinfo b{display:block;font-size:14.5px;font-weight:600;overflow-wrap:anywhere}
+.cinfo span{font-size:11.5px;opacity:.7}
+.expbox{margin-top:26px;border-top:1px solid rgba(255,255,255,.2);padding-top:22px;display:flex;gap:20px;align-items:center}
+.expbox .pic{width:160px;height:110px;border-radius:10px;border:2px solid rgba(255,255,255,.7);background:linear-gradient(135deg,#E2C28E,#B88A52);flex:none;display:grid;place-items:center;overflow:hidden}
+.expbox .pic svg{width:70%}
+.expbox h4{font:600 24px var(--serif);color:var(--band-fg)}
+.expbox p{font-size:13px;opacity:.85;margin:4px 0 10px}
+.expbox .ic3{display:flex;gap:14px;align-items:center;opacity:.9}
+.qform{background:var(--card);color:var(--fg);border-radius:16px;padding:26px 26px 20px;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+.qform h3{text-align:center;font-size:27px;font-weight:600}
+.qform > p{text-align:center;font-size:13px;color:var(--muted);margin:6px 0 18px}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:12px 14px}
+.fg label{display:block;font:600 13px var(--sans);margin-bottom:5px;color:var(--fg)}
+.fg .full{grid-column:1/-1}
+.fg input,.fg select,.fg textarea{width:100%;border:1px solid var(--line);background:var(--bg);color:var(--fg);border-radius:6px;padding:10px 12px;font:400 14px var(--sans)}
+.fg textarea{min-height:92px;resize:vertical}
+.fg input::placeholder,.fg textarea::placeholder{color:var(--muted);opacity:.8}
+.qform .btn{margin-top:16px;padding:1em;border-radius:8px;font-size:15px}
+.qform .priv{display:flex;gap:7px;justify-content:center;align-items:center;font-size:12px;color:var(--muted);margin-top:12px}
+
+/* footer */
+.foot{background:#0C2417;color:#EEE8D8}
+.foot .wrap{padding-block:44px 22px}
+.fcols{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.3fr;gap:30px 36px}
+.fbrand .logo-mark{background:#fff;color:#14432A;border-color:#fff}
+.fbrand .logo{margin-bottom:14px}
+.fbrand .logo-t b{color:#fff}
+.fbrand .logo-t small{color:#C7D3C7}
+.fbrand p{font-size:13px;opacity:.8;max-width:290px}
+.soc{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.soc a{width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.1);display:grid;place-items:center;border:1px solid rgba(255,255,255,.14)}
+.soc a:hover{background:#D9B35F;color:#14432A}
+.fcols h5{font:700 13px var(--sans);letter-spacing:.18em;text-transform:uppercase;margin:0 0 14px;color:#fff}
+.fcols ul{list-style:none;margin:0;padding:0;display:grid;gap:9px;font-size:14px}
+.fcols li a{opacity:.85}
+.fcols li a:hover{opacity:1;color:#E4C06F}
+.fcols .ci li{display:flex;gap:11px;align-items:flex-start}
+.fcols .ci .ico{color:#E4C06F;margin-top:3px}
+.fbar{border-top:1px solid rgba(255,255,255,.14);margin-top:34px;padding-top:18px;display:flex;justify-content:space-between;gap:10px 24px;flex-wrap:wrap;font-size:12.5px;opacity:.85}
+.fbar nav{display:flex;gap:18px;flex-wrap:wrap}
+.legal{margin-top:6px;font-size:11.5px;opacity:.6}
+
+/* floating */
+.chatfab{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:35;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.chatfab span{background:var(--band);color:var(--band-fg);font:600 11.5px var(--sans);padding:4px 10px;border-radius:6px}
+.chatfab a{width:58px;height:58px;border-radius:50%;background:var(--wa);color:#fff;display:grid;place-items:center;box-shadow:0 8px 22px rgba(0,0,0,.3);border:3px solid var(--bg)}
+.chatfab a .ico{width:30px;height:30px}
+.mbar{display:none}
+
+/* bag photography treatment */
+svg text{mix-blend-mode:multiply}
+.pcard .photo svg{position:relative;z-index:1;width:68%;height:auto;margin-bottom:5%;filter:drop-shadow(0 9px 7px rgba(40,25,10,.38))}
+.pcard .photo::before{content:"";position:absolute;left:0;right:0;bottom:0;height:27%;background:linear-gradient(180deg,rgba(130,92,50,.34),rgba(80,52,24,.55));border-top:1px solid rgba(255,255,255,.4)}
+.pcard .photo::after{content:"";position:absolute;left:5%;bottom:9%;width:20%;height:42%;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 90'%3E%3Cpath d='M30 88V20' stroke='%23365f35' stroke-width='2' fill='none'/%3E%3Cg fill='%2352803f'%3E%3Cpath d='M30 20C20 14 20 6 24 0c8 4 10 12 6 20z'/%3E%3Cpath d='M30 38C16 36 10 26 12 18c12 0 20 8 18 20z'/%3E%3Cpath d='M30 38c14-2 20-12 18-20-12 0-20 8-18 20z'/%3E%3Cpath d='M30 60C16 58 8 50 9 42c13 0 21 8 21 18z'/%3E%3Cpath d='M30 60c14-2 22-10 21-18-13 0-21 8-21 18z'/%3E%3C/g%3E%3C/svg%3E") center bottom/contain no-repeat;opacity:.9;pointer-events:none}
+.pcard .photo .badge,.pcard .photo .fav{z-index:2}
+.rc .pic svg{width:118px;height:auto;margin-bottom:6px;filter:drop-shadow(0 6px 5px rgba(40,25,10,.35))}
+.hero-art svg.cluster{filter:drop-shadow(0 18px 18px rgba(60,40,15,.18))}
+
+
+/* responsive */
+@media (max-width:1100px){
+  .nav{gap:18px}.exp-mini{display:none}
+  .range,.pgrid{grid-template-columns:repeat(2,1fr)}
+  .strip .wrap{grid-template-columns:repeat(3,1fr);gap:16px 0}
+  .strip .it:nth-child(4){border-left:0;padding-left:0}
+  .fcols{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:repeat(3,1fr);row-gap:44px}
+  .step:nth-child(3)::after{display:none}
+  .audience{grid-template-columns:repeat(3,1fr);row-gap:18px}
+}
+@media (max-width:900px){
+  .nav,.hdr-cta{display:none}
+  .burger{display:grid;place-items:center}
+  .nav.open{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;background:var(--bg);border-bottom:1px solid var(--line);padding:6px max(16px,env(safe-area-inset-left,0px)) 14px;margin:0}
+  .nav.open a{padding:13px 0;border-bottom:1px solid var(--line)}
+  .hero .wrap,.about .top,.ph,.contact .wrap{grid-template-columns:minmax(0,1fr)}
+  .hero-art{min-height:0}
+  .leafdeco{display:none}
+  .duo{grid-template-columns:1fr}
+  .duo .l{justify-content:flex-start}
+  .vm{grid-template-columns:1fr;gap:24px}
+  .vm > div{border-left:0;padding:0}
+  .supply{grid-template-columns:1fr;text-align:left}
+  .route{justify-content:flex-start}
+  .pgrid3{grid-template-columns:repeat(2,1fr)}
+  .spec-bar{grid-template-columns:1fr 1fr;gap:14px 0}
+  .spec-bar div:nth-child(odd){border-left:0}
+  .assure{grid-template-columns:1fr}
+  .assure div{justify-content:flex-start}
+}
+@media (max-width:640px){
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  .topbar .grp.r2{display:none}
+  .topbar .grp:first-child{gap:4px 16px}
+  .logo-t b{font-size:25px}.logo-mark{width:46px;height:46px;font-size:22px}
+  .sec{padding-block:46px}
+  .range,.pgrid,.pgrid3{grid-template-columns:1fr}
+  .strip .wrap{grid-template-columns:1fr 1fr}
+  .strip .it,.strip .it:nth-child(4){border-left:0;padding-left:0}
+  .feats,.cinfo,.fg{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .step::after{display:none}
+  .audience{grid-template-columns:repeat(2,1fr)}
+  .fcols{grid-template-columns:1fr}
+  .float.a{position:static;margin-top:10px}
+  .float.b{display:none}
+  .hero .proof .sep{display:none}
+  .years{left:8px;width:108px}.years b{font-size:30px}
+  .expbox{flex-direction:column;align-items:flex-start}
+  .supply{padding:22px}
+  .design-cta .acts .btn{flex:1}
+  .chatfab{bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+  .chatfab span{display:none}
+  .mbar{display:grid;grid-template-columns:1fr 1fr auto;position:fixed;left:0;right:0;bottom:0;z-index:36;background:var(--band);color:var(--band-fg);border-top:2px solid #D9B35F;padding:8px max(16px,env(safe-area-inset-right,0px)) calc(8px + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));align-items:center;gap:8px}
+  .mbar a,.mbar span{display:flex;flex-direction:column;align-items:center;gap:2px;font:600 12px var(--sans);padding:4px}
+  .mbar a:first-child{color:#69DD8C}
+  .mbar a:nth-child(2){color:#E4C06F;border-left:1px solid rgba(255,255,255,.2);border-right:1px solid rgba(255,255,255,.2)}
+  .mbar span{padding-inline:18px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<style>
+/* real product photography */
+.stage{position:relative;width:100%;aspect-ratio:var(--ar,640/540)}
+.stage > svg.bk{position:absolute;inset:0;width:100%;height:100%;display:block}
+.stage > img,.stage .pbag{position:absolute;height:var(--h);bottom:var(--b);left:var(--cx);transform:translateX(-50%)}
+.stage > img{width:auto;max-width:none;filter:drop-shadow(0 12px 10px rgba(40,25,10,.28))}
+.stage .pbag img{display:block;height:100%;width:auto;max-width:none;filter:drop-shadow(0 12px 10px rgba(40,25,10,.28))}
+.logo-area{position:absolute;left:20%;top:40%;width:60%;height:26%;border:1.5px dashed rgba(20,67,42,.7);border-radius:4px;display:grid;place-items:center;font:600 clamp(9px,1.3vw,15px) var(--serif);color:#14432A;background:rgba(255,255,255,.18);text-align:center;line-height:1.1;padding:2px}
+.hero-art .stage{filter:none}
+.rc .pic{height:200px;background:#fff;display:block;overflow:hidden}
+.rc .pic img{display:block;width:100%;height:100%;object-fit:contain;transform:scale(1.14);transform-origin:50% 52%}
+.pcard .photo{aspect-ratio:4/5;display:block;background:#fff}
+.pcard .photo::before,.pcard .photo::after{display:none}
+.pimg,.gimg{display:block;width:100%;height:100%;padding:0;border:0;background:#fff;cursor:zoom-in;position:relative;overflow:hidden}
+.pimg img,.gimg img{display:block;width:100%;height:100%;object-fit:contain;transition:transform .35s}
+.pimg:hover img,.gimg:hover img{transform:scale(1.03)}
+.views{position:absolute;right:10px;bottom:10px;background:rgba(20,67,42,.92);color:#fff;font:600 11px var(--sans);padding:5px 11px;border-radius:999px}
+.shopimg{background:linear-gradient(#F4EBD8 0 64%,#D9C49A 64% 100%);border-style:dashed}
+.shopimg .stage > img{filter:drop-shadow(0 14px 10px rgba(60,40,15,.3))}
+.shopimg .tag-pill{z-index:2}
+.prc .art.photo{background:#fff;display:block}
+.prc .art.photo > img{display:block;width:100%;height:100%;object-fit:cover}
+.prc .art.sizes{display:flex;align-items:flex-end;justify-content:center;gap:10px;background:#F6EFE0;padding:8px 10px 0}
+.prc .art.sizes img{width:auto;height:calc(100% * var(--s));max-width:none;object-fit:contain;mix-blend-mode:multiply}
+.expbox .pic{display:block;padding:0;background:#fff}
+.expbox .pic img{display:block;width:100%;height:100%;object-fit:contain}
+.gallery{background:var(--bg2)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin:0 0 28px}
+.chip{border:1.5px solid var(--line);background:var(--card);color:var(--head);border-radius:999px;padding:.6em 1.2em;font:600 13.5px var(--sans);cursor:pointer}
+.chip small{opacity:.65;margin-left:6px;font-weight:500}
+.chip[aria-pressed="true"]{background:var(--band);color:var(--band-fg);border-color:var(--band)}
+.ggrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.gcard{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:var(--shadow);min-width:0}
+.gimg{aspect-ratio:4/5;height:auto}
+.gmeta{padding:14px 16px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.tagm{font:700 10.5px var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.gmeta h3{font:600 19px/1.2 var(--serif)}
+.gmeta p{font-size:13px;color:var(--muted);flex:1}
+.gmeta h3{flex:1}
+.gmeta .btn{margin-top:8px}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(8,18,12,.84);display:grid;place-items:center;padding:max(16px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) max(16px,env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px))}
+.lb-body{background:var(--card);border-radius:16px;overflow:hidden;width:min(640px,100%);max-height:100%;display:flex;flex-direction:column}
+.lb-pic{background:#fff;display:grid;place-items:center;min-height:0}
+.lb-pic img{display:block;width:auto;max-width:100%;height:auto;max-height:calc(100vh - 170px);max-height:calc(100dvh - 170px);object-fit:contain}
+.lb-t{display:flex;flex-direction:column;gap:2px}.lb-t span{font:600 12px var(--sans);color:var(--gold);letter-spacing:.08em;text-transform:uppercase}
+.lb-cap{display:flex;justify-content:space-between;align-items:center;gap:10px 16px;padding:12px 16px;flex-wrap:wrap}
+.lb-cap b{font:600 19px var(--serif);color:var(--head)}
+.lb-x,.lb-nav{position:absolute;width:44px;height:44px;border-radius:50%;border:0;background:#fff;color:#14432A;display:grid;place-items:center;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.35);z-index:2}
+.lb-x{top:max(14px,env(safe-area-inset-top,0px));right:max(14px,env(safe-area-inset-right,0px))}
+.lb-prev{left:max(10px,env(safe-area-inset-left,0px));top:50%;transform:translateY(-50%)}
+.lb-next{right:max(10px,env(safe-area-inset-right,0px));top:50%;transform:translateY(-50%)}
+  .regno{font-weight:600;letter-spacing:.03em;color:#fff}
+@media (max-width:1100px){.ggrid{grid-template-columns:repeat(3,1fr)}}
+@media (max-width:760px){.ggrid{grid-template-columns:repeat(2,1fr);gap:12px}.gmeta{padding:11px 12px 13px}.gmeta h3{font-size:16px}.gmeta p{font-size:12px}.gmeta .btn{font-size:12px;padding:.7em .5em}.rc .pic{height:190px}.lb-prev,.lb-next{top:auto;bottom:max(14px,env(safe-area-inset-bottom,0px));transform:none}}
+</style>
+
+
+</head>
+<body>
+<!-- ============ SOCIAL LINKS: paste your page links between the quotes below ============ -->
+<script>
+var SOCIAL = {
+  facebook:  "",   // e.g. "https://www.facebook.com/yourpage"
+  instagram: "",   // e.g. "https://www.instagram.com/yourhandle"
+  linkedin:  ""    // e.g. "https://www.linkedin.com/company/yourcompany"
+};
+document.addEventListener('DOMContentLoaded', function () {
+  [].forEach.call(document.querySelectorAll('a[data-social]'), function (a) {
+    var u = SOCIAL[a.getAttribute('data-social')];
+    if (u) { a.href = u; a.target = '_blank'; a.rel = 'noopener'; }
+  });
+});
+</script>
+<!-- icon sprite + bag artwork -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="weave" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 1.5h6M0 4.5h6" stroke="#000" stroke-opacity=".10" stroke-width=".9"/>
+      <path d="M1.5 0v6M4.5 0v6" stroke="#fff" stroke-opacity=".12" stroke-width=".7"/>
+    </pattern>
+    <filter id="fabric" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".9 .22" numOctaves="3" seed="7" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 .16  0 0 0 0 .09  0 0 0 0 .03  1.1 0 0 0 -.5" result="d"/><feComposite in="d" in2="SourceGraphic" operator="in"/></filter>
+    <filter id="fleck" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".35 .8" numOctaves="2" seed="11" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 .95  0 0 0 0 .8  1.1 0 0 0 -.6" result="d"/><feComposite in="d" in2="SourceGraphic" operator="in"/></filter>
+    <filter id="soft" x="-20%" y="-5%" width="140%" height="110%"><feGaussianBlur stdDeviation="3"/></filter>
+    <filter id="blur6" x="-30%" y="-80%" width="160%" height="260%"><feGaussianBlur stdDeviation="6"/></filter>
+    <linearGradient id="shadeH" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#000" stop-opacity=".24"/><stop offset=".12" stop-color="#000" stop-opacity=".04"/><stop offset=".36" stop-color="#fff" stop-opacity=".12"/><stop offset=".66" stop-color="#000" stop-opacity=".02"/><stop offset=".92" stop-color="#000" stop-opacity=".17"/><stop offset="1" stop-color="#000" stop-opacity=".32"/></linearGradient>
+    <linearGradient id="shadeV" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#000" stop-opacity=".30"/><stop offset=".1" stop-color="#000" stop-opacity="0"/><stop offset=".84" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".24"/></linearGradient>
+    <linearGradient id="mat" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#EEDCB6"/><stop offset="1" stop-color="#C6A06A"/></linearGradient>
+  </defs>
+  <symbol id="bag" viewBox="0 0 200 230">
+    <clipPath id="bagclip"><path d="M14 72H186L196 222Q197 229 190 229H10Q3 229 4 222Z"/></clipPath>
+    <path d="M76 78C74 30 126 30 124 78" fill="none" stroke="var(--hc,#6B4B2A)" stroke-width="6" stroke-linecap="round"/>
+    <path d="M76 78C74 30 126 30 124 78" fill="none" stroke="#000" stroke-opacity=".4" stroke-width="6" stroke-linecap="round"/>
+    <path d="M14 72H186L196 222Q197 229 190 229H10Q3 229 4 222Z" fill="var(--bagc,#C9A06A)"/>
+    <g clip-path="url(#bagclip)">
+      <rect width="200" height="230" fill="url(#weave)"/>
+      <rect width="200" height="230" filter="url(#fabric)" opacity=".75"/>
+      <rect width="200" height="230" filter="url(#fleck)" opacity=".6"/>
+      <rect width="200" height="230" fill="url(#shadeH)"/>
+      <rect width="200" height="230" fill="url(#shadeV)"/>
+      <g filter="url(#soft)" fill="none" stroke-linecap="round">
+        <path d="M52 94C47 140 50 190 46 226" stroke="#fff" stroke-opacity=".17" stroke-width="9"/>
+        <path d="M97 94C100 150 94 196 98 226" stroke="#000" stroke-opacity=".09" stroke-width="10"/>
+        <path d="M146 94C150 140 144 190 150 226" stroke="#fff" stroke-opacity=".13" stroke-width="9"/>
+      </g>
+      <path d="M184 72L196 222V230H182L174 72Z" fill="#000" fill-opacity=".10"/>
+      <path d="M14 72H186L187 90H13Z" fill="#fff" fill-opacity=".07"/>
+      <path d="M13 90H187" stroke="#000" stroke-opacity=".28" stroke-width="1.4"/>
+      <path d="M13 94H187M12 78H188" stroke="#000" stroke-opacity=".34" stroke-width="1" stroke-dasharray="3.2 2.6"/>
+      <path d="M6 216H194" stroke="#000" stroke-opacity=".3" stroke-width="1" stroke-dasharray="3.2 2.6"/>
+      <rect y="221" width="200" height="9" fill="#000" fill-opacity=".10"/>
+    </g>
+    <path d="M14 72H186" stroke="#000" stroke-opacity=".32" stroke-width="2"/>
+    <g>
+      <rect x="47" y="76" width="20" height="32" rx="2" fill="var(--bagc,#C9A06A)"/><rect x="47" y="76" width="20" height="32" rx="2" fill="#000" fill-opacity=".14"/>
+      <rect x="47" y="76" width="20" height="32" rx="2" fill="none" stroke="#000" stroke-opacity=".4" stroke-dasharray="3 2.4"/>
+      <path d="M49 78L65 106M65 78L49 106" stroke="#000" stroke-opacity=".32"/>
+      <rect x="133" y="76" width="20" height="32" rx="2" fill="var(--bagc,#C9A06A)"/><rect x="133" y="76" width="20" height="32" rx="2" fill="#000" fill-opacity=".14"/>
+      <rect x="133" y="76" width="20" height="32" rx="2" fill="none" stroke="#000" stroke-opacity=".4" stroke-dasharray="3 2.4"/>
+      <path d="M135 78L151 106M151 78L135 106" stroke="#000" stroke-opacity=".32"/>
+    </g>
+    <path d="M57 90C50 8 150 8 143 90" fill="none" stroke="#000" stroke-opacity=".25" stroke-width="10" stroke-linecap="round" transform="translate(0,2)" filter="url(#soft)"/>
+    <path d="M57 90C50 8 150 8 143 90" fill="none" stroke="var(--hc,#6B4B2A)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M57 90C50 8 150 8 143 90" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2.4" stroke-linecap="round" transform="translate(-1.5,-1.5)"/>
+    <path d="M57 90C50 8 150 8 143 90" fill="none" stroke="#000" stroke-opacity=".2" stroke-width="1" stroke-dasharray="2.4 2.2" transform="translate(2,2)"/>
+  </symbol>
+  <symbol id="sprig" viewBox="0 0 40 70">
+    <path d="M20 68V10" stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <g fill="currentColor"><path d="M20 12C13 8 12 3 14 0c6 2 8 7 6 12z"/><path d="M20 24C11 22 7 16 8 11c8 0 12 5 12 13z"/><path d="M20 24c9-2 13-8 12-13-8 0-12 5-12 13z"/><path d="M20 40C10 38 6 32 7 27c9 0 13 5 13 13z"/><path d="M20 40c10-2 14-8 13-13-9 0-13 5-13 13z"/><path d="M20 56C11 54 8 49 9 44c8 0 11 5 11 12z"/><path d="M20 56c9-2 12-7 11-12-8 0-11 5-11 12z"/></g>
+  </symbol>
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 00-7.7 13.6L3 21l4.5-1.2A9 9 0 1012 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M8.6 8.4c-.3.9 0 2 1 3.4s2.3 2.3 3.6 2.8c.9.3 1.7 0 2-.8l-1.6-1-.8.7c-.8-.3-1.8-1.2-2.2-2.1l.7-.8-1-1.6z" fill="currentColor"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-chev" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19C5 10 10 5 19 5c0 9-5 14-14 14zM5 19l8-8"/></symbol>
+  <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3.5 3.5 3.5 14.5 0 18M12 3c-3.5 3.5-3.5 14.5 0 18"/></symbol>
+  <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></symbol>
+  <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+  <symbol id="i-bag" viewBox="0 0 24 24"><path d="M6 8h12l1 12H5zM9 8V6a3 3 0 016 0v2"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M6 18H4v-7h16v7h-2M7 14h10v6H7z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6-6-6-11a6 6 0 0112 0c0 5-6 11-6 11z"/><circle cx="12" cy="10" r="2"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2 1a11 11 0 005 5l1-2 5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"/></symbol>
+  <symbol id="i-box" viewBox="0 0 24 24"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></symbol>
+  <symbol id="i-truck" viewBox="0 0 24 24"><path d="M2 6h11v10H2zM13 10h5l3 3v3h-8"/><circle cx="6.5" cy="18" r="1.8"/><circle cx="17" cy="18" r="1.8"/></symbol>
+  <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8.5 10.5h.01M12 10.5h.01M15.5 10.5h.01"/></symbol>
+  <symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 3v-3l6 3V6h6v15z"/><path d="M7 17h2M12 17h2M17 17h2"/></symbol>
+  <symbol id="i-file" viewBox="0 0 24 24"><path d="M6 3h9l4 4v14H6zM14 3v5h5M9 13h7M9 17h7"/></symbol>
+  <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><path d="M7.5 8.5h.01"/></symbol>
+  <symbol id="i-rupee" viewBox="0 0 24 24"><path d="M7 5h10M7 9h10M7 5c6 0 6 8 0 8h-.5L16 20"/></symbol>
+  <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+  <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+  <symbol id="i-store" viewBox="0 0 24 24"><path d="M4 9l1-5h14l1 5M4 9v11h16V9M4 9a3 3 0 006 0 3 3 0 006 0 3 3 0 004 0M10 20v-6h4v6"/></symbol>
+  <symbol id="i-shirt" viewBox="0 0 24 24"><path d="M8 4L3 7l2 4 3-1v10h8V10l3 1 2-4-5-3a4 4 0 01-8 0z"/></symbol>
+  <symbol id="i-gift" viewBox="0 0 24 24"><rect x="3" y="8" width="18" height="4"/><path d="M5 12v9h14v-9M12 8v13M12 8C9 8 8 4 10 4s2 4 2 4zM12 8c3 0 4-4 2-4s-2 4-2 4z"/></symbol>
+  <symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h3l2 12h10l2-8H7"/><circle cx="9" cy="20" r="1"/><circle cx="17" cy="20" r="1"/></symbol>
+  <symbol id="i-sparkle" viewBox="0 0 24 24"><path d="M12 3l2 6 6 3-6 3-2 6-2-6-6-3 6-3z"/></symbol>
+  <symbol id="i-needle" viewBox="0 0 24 24"><path d="M5 19L19 5M15 5l4 4M5 19l2-4"/></symbol>
+  <symbol id="i-ruler" viewBox="0 0 24 24"><path d="M3 17L17 3l4 4L7 21zM8 12l2 2M11 9l2 2M14 6l2 2"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 20s-8-5-8-11a4.5 4.5 0 018-2.5A4.5 4.5 0 0120 9c0 6-8 11-8 11z"/></symbol>
+  <symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.4"/><path d="M3 20c0-4 3-6 6-6s6 2 6 6M15 14.5c3-.5 6 1 6 5"/></symbol>
+  <symbol id="i-screen" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path d="M14 8h3V4h-3a4 4 0 00-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17 7h.01"/></symbol>
+  <symbol id="i-in" viewBox="0 0 24 24"><path d="M4 9h4v11H4zM10 9h4v2c1-2 6-3 6 2v7h-4v-6c0-2-2-2-2 0v6h-4zM6 4.2a1.8 1.8 0 100 .01"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M4 4l16 16M20 4L4 20"/></symbol>
+  <symbol id="i-yt" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="4"/><path d="M10.5 9.5v5l4-2.5z"/></symbol>
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M3 13l18-8-6 15-3-6z"/></symbol>
+  <symbol id="i-ship" viewBox="0 0 24 24"><path d="M3 16l2 4h14l2-4zM6 16V9h12v7M12 9V4"/></symbol>
+</svg>
+
+<!-- top utility bar -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="grp">
+      <span><svg class="ico"><use href="#i-pin"/></svg>Manufacturer &amp; Exporter</span>
+      <span>West Bengal, India</span>
+      <span><svg class="ico"><use href="#i-mail"/></svg>sonsmistri@gmail.com</span>
+      <span><svg class="ico"><use href="#i-phone"/></svg>+91 90889 23356</span>
+    </div>
+    <div class="grp r2">
+      <span>Export Enquiries Welcome</span>
+      <span><svg class="ico"><use href="#i-globe"/></svg>India + Worldwide Supply &amp; Export</span>
+      <span class="flags">USA &nbsp;|&nbsp; UK &nbsp;|&nbsp; Australia &nbsp;|&nbsp; Netherlands</span>
+    </div>
+  </div>
+</div>
+
+<!-- header -->
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="Mistri &amp; Sons home">
+      <span class="logo-mark"><i></i>M</span>
+      <span class="logo-t"><b>Mistri <em>&amp;</em> Sons</b><small>Jute · Cotton · Canvas · Juco Bags</small></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="#home" class="on">Home</a>
+      <a href="#about">About Us</a>
+      <a href="#products">Products <svg class="ico" style="width:14px;height:14px"><use href="#i-chev"/></svg></a>
+      <a href="#gallery">Gallery</a>
+      <a href="#custom-prints">Custom Prints</a>
+      <a href="#how">How We Work</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="hdr-cta">
+      <a class="btn wa" href="https://wa.me/919088923356" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>WhatsApp Us <svg class="ico"><use href="#i-arrow"/></svg></a>
+      <div class="exp-mini"><svg class="ico" style="width:28px;height:28px;color:var(--head)"><use href="#i-globe"/></svg><div><b>Export</b>Enquiries Welcome</div></div>
+    </div>
+    <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><svg class="ico" style="width:24px;height:24px"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main>
+<!-- HOME / HERO -->
+<section id="home" class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><svg class="ico"><use href="#i-leaf"/></svg>Manufacturer &amp; Exporter — West Bengal, India</span>
+      <h1>Jute Bags <span class="script">Crafted by</span>Mistri &amp; Sons</h1>
+      <div class="rule"></div>
+      <p class="lead"><span>Supplying Across India &amp; Exporting Worldwide — </span><b>USA, UK, Australia, Netherlands</b></p>
+      <p class="sub">Premium jute, cotton, canvas &amp; juco bags made for brands, retail, events and bulk orders — with custom printing, honest stitching and export-ready quality.</p>
+      <div class="cta-row">
+        <a class="btn wa" href="https://wa.me/919088923356" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Order on WhatsApp <svg class="ico"><use href="#i-arrow"/></svg></a>
+        <a class="btn out" href="#products">Explore Products <svg class="ico"><use href="#i-arrow"/></svg></a>
+      </div>
+      <div class="proof">
+        <div><svg class="ico" style="width:26px;height:26px;color:var(--head)"><use href="#i-leaf"/></svg><span><b>100% Natural</b>Eco-Friendly Materials</span></div>
+        <span class="sep"></span>
+        <div><svg class="ico" style="width:26px;height:26px;color:var(--head)"><use href="#i-globe"/></svg><span><b>New Export Unit</b>Export Orders Welcome</span></div>
+      </div>
+    </div>
+
+    <div class="hero-art">
+      <div class="blob"></div>
+      <div class="stage" style="--ar:640/540" role="img" aria-label="Printed tote bags: orange love food jute bag, floral block print tote and tropical palm print bag">
+        <svg class="bk" viewBox="0 0 640 540" aria-hidden="true">
+          <ellipse cx="320" cy="462" rx="332" ry="80" fill="url(#mat)"/>
+          <ellipse cx="320" cy="462" rx="332" ry="80" fill="none" stroke="#fff" stroke-opacity=".4"/>
+          <ellipse cx="112" cy="434" rx="105" ry="11" fill="#2A1A08" opacity=".32" filter="url(#blur6)"/>
+          <ellipse cx="528" cy="434" rx="105" ry="11" fill="#2A1A08" opacity=".32" filter="url(#blur6)"/>
+          <ellipse cx="330" cy="510" rx="170" ry="15" fill="#2A1A08" opacity=".4" filter="url(#blur6)"/>
+        </svg>
+        <img src="01-cut.webp" alt="" style="--h:60%;--cx:17.5%;--b:19%" width="640" height="934" decoding="async">
+        <img src="12-cut.webp" alt="" style="--h:58%;--cx:82.5%;--b:19%" width="640" height="903" decoding="async">
+        <img src="09-cut.webp" alt="" style="--h:76%;--cx:51.5%;--b:6%" width="640" height="911" decoding="async">
+      </div>
+      <div class="float a"><svg class="ico" style="width:34px;height:34px;color:var(--head)"><use href="#i-globe"/></svg><div><b>Export Ready</b>USA • UK • AUS • NL</div></div>
+      <div class="float b"><svg class="ico" style="width:36px;height:36px;color:var(--head)"><use href="#i-shield"/></svg><div><b style="font-family:var(--sans);font-size:15px">Bulk Orders</b>B2B • Retail • Events</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- feature strip -->
+<div class="strip">
+  <div class="wrap">
+    <div class="it"><svg class="ico"><use href="#i-bag"/></svg><div><b>4 Bag Materials</b><span>Jute | Cotton | Canvas | Juco</span></div></div>
+    <div class="it"><svg class="ico"><use href="#i-print"/></svg><div><b>100% Custom Printing</b><span>Logo, Colour &amp; Size Options</span></div></div>
+    <div class="it"><svg class="ico"><use href="#i-clock"/></svg><div><b>24hr Quote Response</b><span>Fast &amp; Clear Pricing</span></div></div>
+    <div class="it"><svg class="ico"><use href="#i-wa"/></svg><div><b>1-click WhatsApp Order</b><span>Easy Enquiry &amp; Support</span></div></div>
+    <div class="it"><svg class="ico"><use href="#i-globe"/></svg><div><b>India + Worldwide</b><span>Supply &amp; Export</span></div></div>
+  </div>
+</div>
+
+<!-- RANGE -->
+<section id="range" class="sec" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="sec-h">
+      <div><div class="kicker">Our Range</div><h2>Bags Made for Every Need</h2></div>
+      <p>From everyday totes to premium corporate &amp; export bags — choose your material, size and print.</p>
+      <a class="link" href="#products">View All Products <svg class="ico"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="range">
+      <a class="rc" href="#products"><div class="pic"><img src="06-card.jpg" alt="Jute wine bottle bag with geometric print" loading="lazy" decoding="async" width="720" height="900"></div><div class="meta"><div><b>Jute Bags</b><small>Shopping • Promotional • Retail</small></div><span class="go"><svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="rc" href="#products"><div class="pic"><img src="11-card.jpg" alt="Cotton canvas tote with black handles" loading="lazy" decoding="async" width="720" height="900"></div><div class="meta"><div><b>Cotton Bags</b><small>Eco Totes • Events • Gifting</small></div><span class="go"><svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="rc" href="#products"><div class="pic"><img src="12-card.jpg" alt="Tropical leaf beach tote bag" loading="lazy" decoding="async" width="720" height="900"></div><div class="meta"><div><b>Canvas Bags</b><small>Heavy Duty • Everyday Use</small></div><span class="go"><svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></span></div></a>
+      <a class="rc" href="#products"><div class="pic"><img src="02-card.jpg" alt="Plain juco tote with navy handles" loading="lazy" decoding="async" width="720" height="900"></div><div class="meta"><div><b>Juco Bags</b><small>Jute + Cotton Blend</small></div><span class="go"><svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></span></div></a>
+    </div>
+  </div>
+  <div class="duo">
+    <div class="l"><div class="stitch" aria-hidden="true"></div><div class="t"><h4>Made in West Bengal</h4><p>Stitched with care, packed for India &amp; the world.</p><a class="link" style="color:var(--band-fg);font-size:13px" href="#about">Know More About Us <svg class="ico"><use href="#i-arrow"/></svg></a></div></div>
+    <div class="r"><div><h4>Custom Prints That Speak for Your Brand</h4><p>Screen, block &amp; digital printing on natural fabrics.</p></div><span class="mini-bags" aria-hidden="true"><i style="background:#C9A06A"></i><i style="background:#EFE6D2"></i><i style="background:#B4AB84"></i></span><a class="btn green" href="#contact">Start Custom Order</a></div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec about" style="margin-top:0">
+  <div class="wrap">
+    <div class="top">
+      <div>
+        <div class="kicker" style="display:flex;gap:12px;align-items:center"><span style="width:22px;height:1.5px;background:var(--gold)"></span>About Us</div>
+        <h2>The Craftsman’s <span class="script">Touch</span> in Every Bag</h2>
+        <p style="color:var(--muted);max-width:520px">At Mistri &amp; Sons, every jute bag carries a story — of skilled hands, honest craft, and a commitment to a greener tomorrow. From our workshop in West Bengal, we create bags that are strong, beautiful, and made to last.</p>
+        <div class="feats">
+          <div class="ft"><span class="dot"><svg class="ico" style="width:24px;height:24px"><use href="#i-leaf"/></svg></span><div><b>Quality Materials</b><span>Natural, durable jute sourced from trusted farmers.</span></div></div>
+          <div class="ft"><span class="dot"><svg class="ico" style="width:24px;height:24px"><use href="#i-needle"/></svg></span><div><b>Strong Stitching</b><span>Double-stitched for extra strength and daily use.</span></div></div>
+          <div class="ft"><span class="dot"><svg class="ico" style="width:24px;height:24px"><use href="#i-tag"/></svg></span><div><b>Custom Branding</b><span>Your logo, your colours — printed &amp; stitched to perfection.</span></div></div>
+          <div class="ft"><span class="dot"><svg class="ico" style="width:24px;height:24px"><use href="#i-rupee"/></svg></span><div><b>Fair Honest Pricing</b><span>No compromise on quality. No hidden costs. Ever.</span></div></div>
+        </div>
+        <div class="since">
+          <a class="btn green" href="#products">Explore Our Products <svg class="ico"><use href="#i-arrow"/></svg></a>
+          <div><div class="sig">Mistri &amp; Sons</div><small>— West Bengal, India</small></div>
+        </div>
+      </div>
+      <div class="shop shopimg" role="img" aria-label="Mistri &amp; Sons jute and cotton bags"><div class="stage" style="position:absolute;inset:0;aspect-ratio:auto"><img src="03-cut.webp" alt="" style="--h:52%;--cx:19%;--b:14%" loading="lazy"><img src="07-cut.webp" alt="" style="--h:68%;--cx:50%;--b:10%" loading="lazy"><img src="02-cut.webp" alt="" style="--h:55%;--cx:81%;--b:14%" loading="lazy"></div><span class="tag-pill"><svg class="ico"><use href="#i-leaf"/></svg>Handcrafted in West Bengal, India</span>
+        
+      </div>
+    </div>
+
+    <div class="vm">
+      <div><span class="dot"><svg class="ico"><use href="#i-eye"/></svg></span><div><h3>Our Vision</h3><p>To be India’s most trusted name in eco-friendly bags — inspiring a shift from plastic to sustainable choices, one bag at a time.</p></div></div>
+      <div><span class="dot"><svg class="ico"><use href="#i-target"/></svg></span><div><h3>Our Mission</h3><p>To craft high-quality, affordable jute bags through skilled craftsmanship, ethical sourcing, and custom solutions for brands and businesses across India and the world.</p></div></div>
+      <div><span class="dot"><svg class="ico"><use href="#i-shield"/></svg></span><div><h3>What We Stand For</h3><ul><li><svg class="ico"><use href="#i-check"/></svg>Sustainability First</li><li><svg class="ico"><use href="#i-check"/></svg>Skilled Local Artisans</li><li><svg class="ico"><use href="#i-check"/></svg>Consistent Quality</li><li><svg class="ico"><use href="#i-check"/></svg>On-Time Delivery</li></ul></div></div>
+    </div>
+
+    <div class="supply">
+      <span class="globe"><svg class="ico"><use href="#i-globe"/></svg></span>
+      <div><h3>Supplying Across India &amp; <span class="script">Exporting Worldwide</span></h3><p>From West Bengal to every corner of India — and to customers beyond borders.</p></div>
+      <div class="route"><div><svg class="ico"><use href="#i-pin"/></svg>Pan India<br>Supply</div><div><svg class="ico"><use href="#i-plane"/></svg>Global<br>Export</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products" class="sec products">
+  <div class="wrap">
+    <div class="center-h">
+      <div class="kicker">— Our Products —</div>
+      <h2>Bags Made to Carry <em>Your Brand</em></h2>
+      <p>Premium eco-friendly bags made in West Bengal, India for retail, events, corporate gifting and export. Fully customisable in size, fabric, colour &amp; printing.</p>
+    </div>
+    <div class="pgrid">
+      <article class="pcard">
+        <div class="photo"><span class="badge">Bestseller</span><button class="fav" aria-label="Save Jute Bags"><svg class="ico"><use href="#i-heart"/></svg></button><button class="pimg" type="button" data-bag="06" data-name="Jute Wine Bottle Bag" aria-label="View all Jute Bags photos"><img src="06-card.jpg" alt="Jute Bags: Jute Wine Bottle Bag" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span></button></div>
+        <h3>Jute Bags <svg class="ico"><use href="#i-leaf"/></svg></h3>
+        <ul class="spec"><li><svg class="ico"><use href="#i-ruler"/></svg>Size 12x14, 14x16, 16x18 inch</li><li><svg class="ico"><use href="#i-leaf"/></svg>10-14 oz</li><li><svg class="ico"><use href="#i-print"/></svg>Custom Logo Printing</li></ul>
+        <p class="desc">Natural, strong &amp; plastic-free everyday tote.</p>
+        <a class="btn gold req block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Jute%20Bags" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a>
+        <div class="two"><a class="btn green" href="#contact"><svg class="ico" style="width:15px;height:15px"><use href="#i-file"/></svg>Get Full Catalogue</a><a class="btn out" href="#contact">Request Custom Quote <svg class="ico" style="width:14px;height:14px"><use href="#i-arrow"/></svg></a></div>
+        <a class="btn wa" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20I%20want%20to%20enquire%20about%20Jute%20Bags" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+      </article>
+      <article class="pcard">
+        <div class="photo"><span class="badge">Popular</span><button class="fav" aria-label="Save Cotton Bags"><svg class="ico"><use href="#i-heart"/></svg></button><button class="pimg" type="button" data-bag="11" data-name="Cotton Canvas Tote, Black Handle" aria-label="View all Cotton Bags photos"><img src="11-card.jpg" alt="Cotton Bags: Cotton Canvas Tote, Black Handle" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span></button></div>
+        <h3>Cotton Bags <svg class="ico"><use href="#i-leaf"/></svg></h3>
+        <ul class="spec"><li><svg class="ico"><use href="#i-ruler"/></svg>Size 12x14, 14x16, 16x18 inch</li><li><svg class="ico"><use href="#i-leaf"/></svg>8-12 oz</li><li><svg class="ico"><use href="#i-print"/></svg>Custom Logo Printing</li></ul>
+        <p class="desc">Soft, light &amp; reusable for retail and daily use.</p>
+        <a class="btn gold req block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Cotton%20Bags" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a>
+        <div class="two"><a class="btn green" href="#contact"><svg class="ico" style="width:15px;height:15px"><use href="#i-file"/></svg>Get Full Catalogue</a><a class="btn out" href="#contact">Request Custom Quote <svg class="ico" style="width:14px;height:14px"><use href="#i-arrow"/></svg></a></div>
+        <a class="btn wa" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20I%20want%20to%20enquire%20about%20Cotton%20Bags" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+      </article>
+      <article class="pcard">
+        <div class="photo"><span class="badge">Premium</span><button class="fav" aria-label="Save Canvas Bags"><svg class="ico"><use href="#i-heart"/></svg></button><button class="pimg" type="button" data-bag="12" data-name="Tropical Leaf Beach Tote Bag" aria-label="View all Canvas Bags photos"><img src="12-card.jpg" alt="Canvas Bags: Tropical Leaf Beach Tote Bag" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span></button></div>
+        <h3>Canvas Bags <svg class="ico"><use href="#i-leaf"/></svg></h3>
+        <ul class="spec"><li><svg class="ico"><use href="#i-ruler"/></svg>Size 12x14, 14x16, 16x18 inch</li><li><svg class="ico"><use href="#i-leaf"/></svg>12-16 oz</li><li><svg class="ico"><use href="#i-print"/></svg>Custom Logo Printing</li></ul>
+        <p class="desc">Durable, heavy-duty carry for brands that last.</p>
+        <a class="btn gold req block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Canvas%20Bags" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a>
+        <div class="two"><a class="btn green" href="#contact"><svg class="ico" style="width:15px;height:15px"><use href="#i-file"/></svg>Get Full Catalogue</a><a class="btn out" href="#contact">Request Custom Quote <svg class="ico" style="width:14px;height:14px"><use href="#i-arrow"/></svg></a></div>
+        <a class="btn wa" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20I%20want%20to%20enquire%20about%20Canvas%20Bags" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+      </article>
+      <article class="pcard">
+        <div class="photo"><span class="badge">Eco Blend</span><button class="fav" aria-label="Save Juco Bags"><svg class="ico"><use href="#i-heart"/></svg></button><button class="pimg" type="button" data-bag="02" data-name="Plain Juco Tote, Navy Handle" aria-label="View all Juco Bags photos"><img src="02-card.jpg" alt="Juco Bags: Plain Juco Tote, Navy Handle" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span></button></div>
+        <h3>Juco Bags <svg class="ico"><use href="#i-leaf"/></svg></h3>
+        <ul class="spec"><li><svg class="ico"><use href="#i-ruler"/></svg>Size 12x14, 14x16, 16x18 inch</li><li><svg class="ico"><use href="#i-leaf"/></svg>10-14 oz</li><li><svg class="ico"><use href="#i-print"/></svg>Custom Logo Printing</li></ul>
+        <p class="desc">Jute + cotton blend with a premium natural feel.</p>
+        <a class="btn gold req block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Juco%20Bags" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a>
+        <div class="two"><a class="btn green" href="#contact"><svg class="ico" style="width:15px;height:15px"><use href="#i-file"/></svg>Get Full Catalogue</a><a class="btn out" href="#contact">Request Custom Quote <svg class="ico" style="width:14px;height:14px"><use href="#i-arrow"/></svg></a></div>
+        <a class="btn wa" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20I%20want%20to%20enquire%20about%20Juco%20Bags" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Enquire on WhatsApp</a>
+      </article>
+    </div>
+    <div class="spec-bar">
+      <div><svg class="ico"><use href="#i-box"/></svg><span>Domestic MOQ: 100 pcs<br>Export MOQ: 500 pcs</span></div>
+      <div><svg class="ico"><use href="#i-box"/></svg>Sample Available</div>
+      <div><svg class="ico"><use href="#i-ship"/></svg><span>FOB Kolkata Port<br>Price on Request</span></div>
+      <div><svg class="ico"><use href="#i-factory"/></svg>New Export Unit</div>
+      <div><svg class="ico"><use href="#i-truck"/></svg><span>Pan India &amp; Export Delivery<br>Lead Time 12-15 Days</span></div>
+    </div>
+    <div class="need">
+      <span><b style="color:var(--head)">Need a custom size, colour or print?</b> &nbsp;We make bags exactly the way your brand needs them.</span>
+      <div class="acts"><a class="btn green sm" href="#contact"><svg class="ico"><use href="#i-file"/></svg>Get Full Catalogue</a><a class="btn gold sm" href="#contact">Request Custom Quote <svg class="ico"><use href="#i-arrow"/></svg></a><a class="btn wa sm" href="https://wa.me/919088923356" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Enquire on WhatsApp</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery" class="sec gallery">
+  <div class="wrap">
+    <div class="center-h">
+      <div class="kicker">— Design Gallery —</div>
+      <h2>Ready Designs, <em>Your Colours</em></h2>
+      <p>A look at bags we make. Tap the 3 views button on any bag to see its front, back and side. Prices depend on size, quantity and print, so ask and we reply with a quote.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Filter by material"><button class="chip" type="button" data-f="all" aria-pressed="true">All<small>12</small></button><button class="chip" type="button" data-f="jute" aria-pressed="false">Jute<small>1</small></button><button class="chip" type="button" data-f="cotton" aria-pressed="false">Cotton<small>3</small></button><button class="chip" type="button" data-f="canvas" aria-pressed="false">Canvas<small>3</small></button><button class="chip" type="button" data-f="juco" aria-pressed="false">Juco<small>8</small></button></div>
+    <div class="ggrid" id="ggrid">
+      <article class="gcard" data-cat="cotton canvas juco">
+        <button class="gimg" type="button" data-bag="01" data-name="Floral Block Print Tote" aria-label="View front, back and side of Floral Block Print Tote">
+          <img src="01-card.jpg" alt="Floral Block Print Tote" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Cotton Canvas + Juco</span><h3>Floral Block Print Tote</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Floral%20Block%20Print%20Tote" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="juco">
+        <button class="gimg" type="button" data-bag="02" data-name="Plain Juco Tote, Navy Handle" aria-label="View front, back and side of Plain Juco Tote, Navy Handle">
+          <img src="02-card.jpg" alt="Plain Juco Tote, Navy Handle" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Juco</span><h3>Plain Juco Tote, Navy Handle</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Plain%20Juco%20Tote%2C%20Navy%20Handle" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="juco">
+        <button class="gimg" type="button" data-bag="03" data-name="Blue Stripe Juco Tote" aria-label="View front, back and side of Blue Stripe Juco Tote">
+          <img src="03-card.jpg" alt="Blue Stripe Juco Tote" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Juco</span><h3>Blue Stripe Juco Tote</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Blue%20Stripe%20Juco%20Tote" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="cotton">
+        <button class="gimg" type="button" data-bag="04" data-name="Warli Art Cotton Bag" aria-label="View front, back and side of Warli Art Cotton Bag">
+          <img src="04-card.jpg" alt="Warli Art Cotton Bag" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Cotton</span><h3>Warli Art Cotton Bag</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Warli%20Art%20Cotton%20Bag" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="juco">
+        <button class="gimg" type="button" data-bag="05" data-name="Juco Gift Bag" aria-label="View front, back and side of Juco Gift Bag">
+          <img src="05-card.jpg" alt="Juco Gift Bag" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Juco</span><h3>Juco Gift Bag</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Juco%20Gift%20Bag" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="jute">
+        <button class="gimg" type="button" data-bag="06" data-name="Jute Wine Bottle Bag" aria-label="View front, back and side of Jute Wine Bottle Bag">
+          <img src="06-card.jpg" alt="Jute Wine Bottle Bag" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Jute</span><h3>Jute Wine Bottle Bag</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Jute%20Wine%20Bottle%20Bag" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="juco">
+        <button class="gimg" type="button" data-bag="07" data-name="Love Food Juco Bag" aria-label="View front, back and side of Love Food Juco Bag">
+          <img src="07-card.jpg" alt="Love Food Juco Bag" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Juco</span><h3>Love Food Juco Bag</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Love%20Food%20Juco%20Bag" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="juco">
+        <button class="gimg" type="button" data-bag="08" data-name="Juco Lunch Tote, Navy Band" aria-label="View front, back and side of Juco Lunch Tote, Navy Band">
+          <img src="08-card.jpg" alt="Juco Lunch Tote, Navy Band" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Juco</span><h3>Juco Lunch Tote, Navy Band</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Juco%20Lunch%20Tote%2C%20Navy%20Band" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="juco">
+        <button class="gimg" type="button" data-bag="09" data-name="Love Food Juco Bag, Orange Trim" aria-label="View front, back and side of Love Food Juco Bag, Orange Trim">
+          <img src="09-card.jpg" alt="Love Food Juco Bag, Orange Trim" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Juco</span><h3>Love Food Juco Bag, Orange Trim</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Love%20Food%20Juco%20Bag%2C%20Orange%20Trim" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="juco">
+        <button class="gimg" type="button" data-bag="10" data-name="Button Flap Striped Juco Bag" aria-label="View front, back and side of Button Flap Striped Juco Bag">
+          <img src="10-card.jpg" alt="Button Flap Striped Juco Bag" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Juco</span><h3>Button Flap Striped Juco Bag</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Button%20Flap%20Striped%20Juco%20Bag" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="cotton canvas">
+        <button class="gimg" type="button" data-bag="11" data-name="Cotton Canvas Tote, Black Handle" aria-label="View front, back and side of Cotton Canvas Tote, Black Handle">
+          <img src="11-card.jpg" alt="Cotton Canvas Tote, Black Handle" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Cotton Canvas</span><h3>Cotton Canvas Tote, Black Handle</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Cotton%20Canvas%20Tote%2C%20Black%20Handle" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+      <article class="gcard" data-cat="canvas">
+        <button class="gimg" type="button" data-bag="12" data-name="Tropical Leaf Beach Tote Bag" aria-label="View front, back and side of Tropical Leaf Beach Tote Bag">
+          <img src="12-card.jpg" alt="Tropical Leaf Beach Tote Bag" loading="lazy" decoding="async" width="720" height="900"><span class="views">3 views</span>
+        </button>
+        <div class="gmeta"><span class="tagm">Canvas</span><h3>Tropical Leaf Beach Tote Bag</h3>
+          <a class="btn gold sm block" href="https://wa.me/919088923356?text=Hi%20Mistri%20%26%20Sons%2C%20please%20share%20the%20price%20for%20Tropical%20Leaf%20Beach%20Tote%20Bag" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- CUSTOM PRINTS -->
+<section id="custom-prints" class="sec prints">
+  <div class="wrap">
+    <div class="crumb"><span>Home</span><span>›</span><b>Custom Prints</b></div>
+    <div class="ph">
+      <div>
+        <span class="eyebrow"><svg class="ico"><use href="#i-print"/></svg>Custom Printing Studio — West Bengal</span>
+        <h2>Your Design, Beautifully <span class="script">Printed</span></h2>
+        <p class="lead">Premium prints on eco-friendly jute &amp; cotton bags — vibrant, durable and made to make your brand unforgettable.</p>
+        <div class="cta-row"><a class="btn green" href="#contact">Get a Free Quote <svg class="ico"><use href="#i-arrow"/></svg></a><a class="btn out" href="https://wa.me/919088923356" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Chat on WhatsApp</a></div>
+        <div class="ticks">
+          <div><svg class="ico"><use href="#i-leaf"/></svg><span><b>100% Eco-Friendly</b>Materials</span></div>
+          <div><svg class="ico"><use href="#i-shield"/></svg><span><b>High-Quality</b>Inks</span></div>
+          <div><svg class="ico"><use href="#i-box"/></svg><span><b>Domestic MOQ</b>100 pcs</span></div>
+          <div><svg class="ico"><use href="#i-truck"/></svg><span><b>Pan-India</b>Shipping</span></div>
+        </div>
+      </div>
+      <div class="ph-art">
+        <div class="stage" style="--ar:600/420" role="img" aria-label="Printed tote bags: tropical palm print, red tomato message print and a plain jute bag with a logo area">
+          <svg class="bk" viewBox="0 0 600 420" aria-hidden="true">
+            <ellipse cx="270" cy="220" rx="262" ry="190" fill="#E9DDC4" opacity=".7"/>
+            <ellipse cx="300" cy="358" rx="300" ry="62" fill="url(#mat)"/>
+            <ellipse cx="300" cy="358" rx="300" ry="62" fill="none" stroke="#fff" stroke-opacity=".4"/>
+            <ellipse cx="129" cy="322" rx="100" ry="10" fill="#2A1A08" opacity=".3" filter="url(#blur6)"/>
+            <ellipse cx="298" cy="388" rx="130" ry="12" fill="#2A1A08" opacity=".38" filter="url(#blur6)"/>
+            <ellipse cx="478" cy="331" rx="100" ry="10" fill="#2A1A08" opacity=".3" filter="url(#blur6)"/>
+          </svg>
+          <img src="12-cut.webp" alt="" style="--h:62%;--cx:21.5%;--b:24%" width="640" height="903" decoding="async">
+          <img src="07-cut.webp" alt="" style="--h:82%;--cx:49.7%;--b:8%" width="640" height="1096" decoding="async">
+          <div class="pbag" style="--h:66%;--cx:79.7%;--b:22%"><img src="02-cut.webp" alt="" width="640" height="969" decoding="async"><span class="logo-area">Your logo here</span></div>
+        </div>
+        
+      </div>
+    </div>
+
+    <div class="pgrid3">
+      <article class="prc"><div class="art a1 photo"><img src="03-card.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 62%"></div><div class="body"><span class="ic"><svg class="ico"><use href="#i-screen"/></svg></span><h4>Screen Printing</h4><p>Sharp, bold &amp; long-lasting prints for logos and bulk orders.</p><a href="#contact">Price on Request <svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></a></div></article>
+      <article class="prc"><div class="art a2 photo"><img src="04-card.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 55%"></div><div class="body"><span class="ic"><svg class="ico"><use href="#i-print"/></svg></span><h4>Digital Printing</h4><p>Full-colour, high-resolution prints — perfect for photos and intricate art.</p><a href="#contact">Price on Request <svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></a></div></article>
+      <article class="prc"><div class="art a3 photo"><img src="10-card.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 52%"></div><div class="body"><span class="ic"><svg class="ico"><use href="#i-needle"/></svg></span><h4>Embroidery</h4><p>Premium stitched logos that add texture, class and durability.</p><a href="#contact">Price on Request <svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></a></div></article>
+      <article class="prc"><div class="art a4 photo"><img src="09-card.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 8%"></div><div class="body"><span class="ic"><svg class="ico"><use href="#i-sparkle"/></svg></span><h4>Foil &amp; Glitter</h4><p>Shimmering gold, silver &amp; rose-gold finishes for a premium look.</p><a href="#contact">Add a touch of shine <svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></a></div></article>
+      <article class="prc"><div class="art a5 photo sizes"><img src="06-card.jpg" alt="" loading="lazy" style="--s:.78"><img src="02-card.jpg" alt="" loading="lazy" style="--s:1"><img src="12-card.jpg" alt="" loading="lazy" style="--s:1.15"></div><div class="body"><span class="ic"><svg class="ico"><use href="#i-ruler"/></svg></span><h4>Custom Sizes</h4><p>Choose from 8" to 18" or get a fully custom size made for you.</p><a href="#contact">View Size Chart <svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></a></div></article>
+      <article class="prc"><div class="art a6 photo"><img src="01-card.jpg" alt="" loading="lazy" decoding="async" style="object-position:50% 58%"></div><div class="body"><span class="ic"><svg class="ico"><use href="#i-gift"/></svg></span><h4>Festive Designs</h4><p>Special editions for Durga Puja, Diwali, Eid, Christmas &amp; more.</p><a href="#contact">See Festive Collection <svg class="ico" style="width:13px;height:13px"><use href="#i-arrow"/></svg></a></div></article>
+    </div>
+
+    <div class="welcome">
+      <h3>Every Business Welcome</h3><div class="gl"></div>
+      <p>No matter your business size or style, we print bags that carry your brand forward.</p>
+      <div class="audience">
+        <div><span class="ic"><svg class="ico"><use href="#i-store"/></svg></span><b>Retail Shops</b><small>Branded carry bags</small></div>
+        <div><span class="ic"><svg class="ico"><use href="#i-shirt"/></svg></span><b>Fashion Brands</b><small>Stylish everyday totes</small></div>
+        <div><span class="ic"><svg class="ico"><use href="#i-gift"/></svg></span><b>Corporate Gifting</b><small>Events, hampers &amp; kits</small></div>
+        <div><span class="ic"><svg class="ico"><use href="#i-cart"/></svg></span><b>Supermarkets</b><small>Reusable &amp; eco-friendly</small></div>
+        <div><span class="ic"><svg class="ico"><use href="#i-box"/></svg></span><b>Wholesalers</b><small>Bulk orders, great rates</small></div>
+        <div><span class="ic"><svg class="ico"><use href="#i-bag"/></svg></span><b>E-Commerce Sellers</b><small>Packaging that impresses</small></div>
+      </div>
+    </div>
+    <div class="design-cta">
+      <div><h3>Have a design in mind?</h3><span class="script">Let’s print it beautifully.</span><p>Share your artwork on WhatsApp and get a free mockup &amp; quote within 24 hours.</p></div>
+      <div class="acts"><a class="btn wa" href="https://wa.me/919088923356" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Send Your Design on WhatsApp</a><a class="btn out" href="#contact">Request a Callback</a></div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW WE WORK -->
+<section id="how" class="sec how">
+  <div class="wrap">
+    <div class="center-h">
+      <span class="eyebrow"><svg class="ico"><use href="#i-leaf"/></svg>Our Process</span>
+      <h2>How We Work - Simple &amp; Transparent</h2>
+      <p>From your first message to final delivery, we keep every step <b style="color:var(--head)">clear, honest and hassle-free.</b></p>
+    </div>
+    <div class="steps">
+      <div class="step"><span class="n">1</span><span class="ic"><svg class="ico"><use href="#i-chat"/></svg></span><h3>Enquiry</h3><p>Share your requirement on WhatsApp, call or email. We understand your bag type, size &amp; quantity.</p></div>
+      <div class="step"><span class="n">2</span><span class="ic"><svg class="ico"><use href="#i-file"/></svg></span><h3>Quotation</h3><p>Get a clear, transparent quote with pricing, MOQ &amp; timeline. No hidden charges.</p></div>
+      <div class="step"><span class="n">3</span><span class="ic"><svg class="ico"><use href="#i-bag"/></svg></span><h3>Sample</h3><p>Approve size, fabric, stitching &amp; print with a physical sample.</p></div>
+      <div class="step"><span class="n">4</span><span class="ic"><svg class="ico"><use href="#i-factory"/></svg></span><h3>Production</h3><p>We manufacture with care — quality checked at every stage.</p></div>
+      <div class="step"><span class="n">5</span><span class="ic"><svg class="ico"><use href="#i-truck"/></svg></span><h3>Delivery</h3><p>Carefully packed and delivered across India. Worldwide export available.</p></div>
+    </div>
+    <div class="assure">
+      <div><svg class="ico"><use href="#i-shield"/></svg><span><b>Transparent Pricing</b><span>Clear quote, no surprises</span></span></div>
+      <div><svg class="ico"><use href="#i-leaf"/></svg><span><b>Premium Quality</b><span>Durable fabric &amp; stitching</span></span></div>
+      <div><svg class="ico"><use href="#i-people"/></svg><span><b>Dedicated Support</b><span>Guidance at every step</span></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div>
+      <span class="pill-l">Get in Touch</span>
+      <h2>Tell Us What You Need, We’ll Do the Rest.</h2>
+      <div class="rule"></div>
+      <p class="intro">From jute, cotton &amp; paper bags to custom printed packaging — tell us your idea, and our team will handle design, sampling, production and delivery.</p>
+      <div class="cinfo">
+        <div><span class="ic"><svg class="ico"><use href="#i-wa"/></svg></span><span><small>WhatsApp</small><b>+91 90889 23356</b><span>Chat with us instantly</span></span></div>
+        <div><span class="ic"><svg class="ico"><use href="#i-mail"/></svg></span><span><small>Email</small><b>sonsmistri@gmail.com</b><span>For enquiries &amp; quotations</span></span></div>
+        <div><span class="ic"><svg class="ico"><use href="#i-clock"/></svg></span><span><small>Working Hours</small><b>Mon-Sat 10 AM - 7 PM IST</b><span>Sunday Closed</span></span></div>
+        <div><span class="ic"><svg class="ico"><use href="#i-pin"/></svg></span><span><small>Location</small><b>West Bengal, India</b><span>Serving customers across India</span></span></div>
+      </div>
+      <div class="expbox">
+        <div class="pic" aria-hidden="true"><img src="05-card.jpg" alt="" loading="lazy" width="720" height="900"></div>
+        <div><h4>India + Worldwide Supply &amp; Export</h4><p>New Export Unit • Pan-India delivery &amp; bulk export orders welcome.</p><div class="ic3"><svg class="ico"><use href="#i-globe"/></svg><span>•</span><svg class="ico"><use href="#i-ship"/></svg><span>•</span><svg class="ico"><use href="#i-plane"/></svg></div></div>
+      </div>
+    </div>
+
+    <form class="qform" id="qform" novalidate>
+      <h3>Request a Quote</h3>
+      <p>Fill this quick form — we’ll continue on WhatsApp.</p>
+      <div class="fg">
+        <div><label for="qn">Your Name</label><input id="qn" name="name" placeholder="Enter your name" autocomplete="name"></div>
+        <div><label for="qb">Business</label><input id="qb" name="biz" placeholder="Your business / brand name" autocomplete="organization"></div>
+        <div><label for="qt">Bag Type</label><select id="qt" name="type"><option value="">Select bag type</option><option>Jute Bags</option><option>Cotton Bags</option><option>Canvas Bags</option><option>Juco Bags</option><option>Custom Printed Bags</option></select></div>
+        <div><label for="qq">Quantity</label><input id="qq" name="qty" placeholder="e.g. 500 pcs" inputmode="numeric"></div>
+        <div class="full"><label for="qd">Size, Print &amp; Details</label><textarea id="qd" name="details" placeholder="e.g. 12 x 14 inch, 1-side print, logo in green..."></textarea></div>
+      </div>
+      <a class="btn wa block" id="waSend" href="https://wa.me/919088923356" target="_blank" rel="noopener"><svg class="ico"><use href="#i-wa"/></svg>Send on WhatsApp <svg class="ico"><use href="#i-arrow"/></svg></a>
+      <div class="priv"><svg class="ico" style="width:14px;height:14px"><use href="#i-shield"/></svg>Your details stay private. We reply within working hours.</div>
+    </form>
+  </div>
+</section>
+</main>
+
+<!-- FOOTER -->
+<footer class="foot">
+  <div class="wrap">
+    <div class="fcols">
+      <div class="fbrand">
+        <a class="logo" href="#home"><span class="logo-mark"><i></i>M</span><span class="logo-t"><b>Mistri <em>&amp;</em> Sons</b><small>Premium Bags · West Bengal</small></span></a>
+        <p>Handmade with care in West Bengal. Jute, cotton, canvas and juco bags for brands, retail and export.</p>
+        <div class="soc">
+          <a href="#home" data-social="facebook" aria-label="Facebook"><svg class="ico"><use href="#i-fb"/></svg></a>
+          <a href="#home" data-social="instagram" aria-label="Instagram"><svg class="ico"><use href="#i-ig"/></svg></a>
+          <a href="https://wa.me/919088923356" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ico"><use href="#i-wa"/></svg></a>
+          <a href="#home" data-social="linkedin" aria-label="LinkedIn"><svg class="ico"><use href="#i-in"/></svg></a>
+          <a href="#home" aria-label="X"><svg class="ico"><use href="#i-x"/></svg></a>
+          <a href="#home" aria-label="YouTube"><svg class="ico"><use href="#i-yt"/></svg></a>
+        </div>
+      </div>
+      <div><h5>Products</h5><ul><li><a href="#products">Jute Bags</a></li><li><a href="#products">Cotton Tote Bags</a></li><li><a href="#products">Canvas Bags</a></li><li><a href="#products">Juco Bags</a></li><li><a href="#custom-prints">Custom Printed Bags</a></li><li><a href="#custom-prints">Festive Designs</a></li><li><a href="#custom-prints">Corporate Gift Bags</a></li></ul></div>
+      <div><h5>Company</h5><ul><li><a href="#about">About Us</a></li><li><a href="#about">Vision &amp; Mission</a></li><li><a href="#how">How We Work</a></li><li><a href="#custom-prints">Bespoke Prints</a></li><li><a href="#products">Product Catalogue</a></li><li><a href="#gallery">Design Gallery</a></li><li><a href="#contact">FAQ</a></li><li><a href="#contact">Contact</a></li></ul></div>
+      <div><h5>Contact</h5><ul class="ci">
+        <li><svg class="ico"><use href="#i-phone"/></svg><span>+91 90889 23356 (Call)</span></li>
+        <li><svg class="ico"><use href="#i-wa"/></svg><span>+91 90889 23356 (WhatsApp)</span></li>
+        <li><svg class="ico"><use href="#i-mail"/></svg><span>sonsmistri@gmail.com</span></li>
+        <li><svg class="ico"><use href="#i-pin"/></svg><span>West Bengal, India</span></li>
+        <li><svg class="ico"><use href="#i-clock"/></svg><span>Mon - Sat: 10 AM - 7 PM IST</span></li>
+        <li><svg class="ico"><use href="#i-file"/></svg><span>GSTIN: <b class="regno">[add GST number]</b></span></li>
+        <li><svg class="ico"><use href="#i-globe"/></svg><span>IEC: <b class="regno">[add IEC number]</b></span></li>
+      </ul></div>
+    </div>
+    <div class="fbar">
+      <span>© 2026 Mistri &amp; Sons. All Rights Reserved. &nbsp;·&nbsp; Made with ♥ in West Bengal</span>
+      <nav><a href="#home">Privacy Policy</a><a href="#home">Terms</a><a href="#contact">FAQs</a><a href="#home">Sitemap</a></nav>
+    </div>
+    <div class="legal">Jute • Cotton • Canvas • Juco • Custom Eco Bags</div>
+  </div>
+</footer>
+
+<div class="chatfab"><span>Chat with us</span><a href="https://wa.me/919088923356" target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg class="ico"><use href="#i-wa"/></svg></a></div>
+<div class="mbar">
+  <a href="https://wa.me/919088923356" target="_blank" rel="noopener"><svg class="ico" style="width:26px;height:26px"><use href="#i-wa"/></svg>WhatsApp</a>
+  <a href="#contact"><svg class="ico" style="width:26px;height:26px"><use href="#i-plane"/></svg>Get Quote</a>
+  <span>EN</span>
+</div>
+
+<script>
+(function(){
+  var burger=document.getElementById('burger'),nav=document.getElementById('nav');
+  burger.addEventListener('click',function(){var o=nav.classList.toggle('open');burger.setAttribute('aria-expanded',o)});
+  nav.addEventListener('click',function(e){if(e.target.closest('a'))nav.classList.remove('open')});
+
+  /* highlight current section in nav */
+  var links=[].slice.call(nav.querySelectorAll('a'));
+  var map={home:0,range:0,about:1,products:2,gallery:3,'custom-prints':4,how:5,contact:6};
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){
+      if(e.isIntersecting&&map[e.target.id]!==undefined){links.forEach(function(l){l.classList.remove('on')});links[map[e.target.id]].classList.add('on')}
+    })},{rootMargin:'-40% 0px -55% 0px'});
+    ['home','range','about','products','gallery','custom-prints','how','contact'].forEach(function(id){var el=document.getElementById(id);if(el)io.observe(el)});
+  }
+
+  /* quote form: builds the WhatsApp message */
+  var f=document.getElementById('qform'),a=document.getElementById('waSend');
+  function build(){
+    var v=function(id){return (document.getElementById(id).value||'').trim()};
+    var lines=['Hi Mistri & Sons, I would like a quote.'];
+    if(v('qn'))lines.push('Name: '+v('qn'));
+    if(v('qb'))lines.push('Business: '+v('qb'));
+    if(v('qt'))lines.push('Bag type: '+v('qt'));
+    if(v('qq'))lines.push('Quantity: '+v('qq'));
+    if(v('qd'))lines.push('Details: '+v('qd'));
+    a.href='https://wa.me/919088923356?text='+encodeURIComponent(lines.join('\n'));
+  }
+  f.addEventListener('input',build);f.addEventListener('change',build);
+  f.addEventListener('submit',function(e){e.preventDefault()});
+  build();
+})();
+</script>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="Bag views">
+  <button class="lb-x" type="button" aria-label="Close"><svg class="ico"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button class="lb-nav lb-prev" type="button" aria-label="Previous photo"><svg class="ico" style="transform:rotate(180deg)"><use href="#i-arrow"/></svg></button>
+  <button class="lb-nav lb-next" type="button" aria-label="Next photo"><svg class="ico"><use href="#i-arrow"/></svg></button>
+  <div class="lb-body">
+    <div class="lb-pic"><img id="lbimg" alt=""></div>
+    <div class="lb-cap"><div class="lb-t"><b id="lbname"></b><span id="lbview"></span></div><a class="btn gold sm" id="lbwa" href="#" target="_blank" rel="noopener"><svg class="ico"><use href="#i-tag"/></svg>Request Price</a></div>
+  </div>
+</div>
+<script>
+(function(){
+  var lb=document.getElementById('lb'),img=document.getElementById('lbimg'),nm=document.getElementById('lbname'),vw=document.getElementById('lbview'),waL=document.getElementById('lbwa');
+  var prev=lb.querySelector('.lb-prev'),next=lb.querySelector('.lb-next');
+  var list=[],idx=0,last=null,V=[['card','Front view'],['back','Back view'],['side','Side view']];
+  function show(){var it=list[idx];img.src=it.src;img.alt=it.name+', '+it.view.toLowerCase();nm.textContent=it.name;vw.textContent=it.view+' · '+(idx+1)+' of '+list.length;
+    waL.href='https://wa.me/919088923356?text='+encodeURIComponent('Hi Mistri & Sons, please share the price for '+it.name);
+    prev.hidden=next.hidden=false}
+  function openLb(el){var n=el.getAttribute('data-bag'),name=el.getAttribute('data-name');list=V.map(function(v){return {src:''+n+'-'+v[0]+'.jpg',view:v[1],name:name}});idx=0;last=el;show();lb.hidden=false;document.body.style.overflow='hidden';lb.querySelector('.lb-x').focus()}
+  function closeLb(){lb.hidden=true;document.body.style.overflow='';img.removeAttribute('src');if(last)last.focus()}
+  function step(d){idx=(idx+d+list.length)%list.length;show()}
+  document.addEventListener('click',function(e){var t=e.target.closest('[data-bag]');if(t&&!lb.contains(t)){e.preventDefault();openLb(t)}});
+  lb.addEventListener('click',function(e){if(e.target===lb||e.target.closest('.lb-x'))closeLb();else if(e.target.closest('.lb-prev'))step(-1);else if(e.target.closest('.lb-next'))step(1)});
+  document.addEventListener('keydown',function(e){if(lb.hidden)return;if(e.key==='Escape')closeLb();else if(e.key==='ArrowLeft')step(-1);else if(e.key==='ArrowRight')step(1)});
+  var chips=[].slice.call(document.querySelectorAll('.chip')),cardsEl=[].slice.call(document.querySelectorAll('.gcard'));
+  chips.forEach(function(c){c.addEventListener('click',function(){var f=c.getAttribute('data-f');
+    chips.forEach(function(x){x.setAttribute('aria-pressed',x===c?'true':'false')});
+    cardsEl.forEach(function(g){g.hidden=!(f==='all'||g.getAttribute('data-cat').split(' ').indexOf(f)>-1)})})});
+})();
+</script>
+</body>
+</html>
+
+</body></html>
